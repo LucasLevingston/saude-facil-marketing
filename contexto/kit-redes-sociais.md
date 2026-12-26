@@ -22,7 +22,7 @@ O Saúde Fácil é a plataforma que organiza a agenda, a recepção e o prontuá
 ### Diferenciais para repetir em todo conteúdo
 
 1. **Do agendamento ao prontuário num lugar só:** busca, agenda, pagamento, check-in, anamnese, prontuário, exames e avaliação.
-2. **Recepção sem papel:** o paciente mostra o QR Code e entra na fila; a recepção acompanha o status em tempo real.
+2. **Recepção sem papel:** o paciente lê o QR Code da clínica, ou o atendente o coloca na fila; a recepção acompanha o status em tempo real.
 3. **Presencial ou on-line:** o profissional escolhe a modalidade, e o link do Meet é gerado na consulta.
 4. **Começa de graça:** cada profissional tem 5 agendamentos gratuitos pelo sistema antes de assinar um plano (individual ou de clínica).
 5. **Feito no Brasil, para o Brasil:** Pix e cartão via Mercado Pago, linguagem simples, suporte em português.
@@ -126,7 +126,7 @@ Os 9 primeiros posts formam o grid inicial do Instagram: quem chegar ao perfil e
 
 ### 1. Apresentação (carrossel, 6 telas, fixado)
 
-**Telas:** (1) "Sua clínica organizada. Seu paciente sem fila." com a logo; (2) "Agenda no caderno, confirmação no WhatsApp, fila na recepção?"; (3) "O paciente marca e paga pelo celular"; (4) "Na chegada, mostra o QR Code e entra na fila"; (5) "Você atende com anamnese, prontuário e exames num lugar só"; (6) "Comece grátis: 5 agendamentos por profissional" + @.
+**Telas:** (1) "Sua clínica organizada. Seu paciente sem fila." com a logo; (2) "Agenda no caderno, confirmação no WhatsApp, fila na recepção?"; (3) "O paciente marca e paga pelo celular"; (4) "Na chegada, lê o QR Code da clínica e entra na fila, ou a recepção coloca na fila"; (5) "Você atende com anamnese, prontuário e exames num lugar só"; (6) "Comece grátis: 5 agendamentos por profissional" + @.
 
 **Legenda:**
 
@@ -140,9 +140,9 @@ Os 9 primeiros posts formam o grid inicial do Instagram: quem chegar ao perfil e
 
 ### 2. Check-in por QR Code (Reels, 15–20 s)
 
-**Roteiro:** gancho na tela: "Fila na recepção em 2026?" → o paciente chega e mostra o QR Code no celular → a recepcionista lê o código → o nome aparece na fila do painel com status "Na fila" → texto final: "Check-in em segundos. Saúde Fácil."
+**Roteiro:** gancho na tela: "Fila na recepção em 2026?" → o paciente chega e lê o QR Code da clínica (ou o atendente o coloca na fila) → o nome aparece na fila do painel com status "Na fila" → texto final: "Check-in em segundos. Saúde Fácil."
 
-**Legenda:** Sem ficha de papel e sem "qual seu nome mesmo?". O paciente chega, mostra o QR Code e já entra na fila da recepção, que acompanha tudo em tempo real. Quer ver na sua clínica? Chama no direct.
+**Legenda:** Sem ficha de papel e sem "qual seu nome mesmo?". O paciente chega, lê o QR Code da clínica e já entra na fila da recepção, que acompanha tudo em tempo real. Quer ver na sua clínica? Chama no direct.
 
 ### 3. Para quem é (estático)
 

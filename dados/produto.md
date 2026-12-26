@@ -17,14 +17,12 @@ O site, a API e os materiais dizem coisas diferentes. **Até Lucas decidir, nenh
 
 **Decisão de Lucas:** _preencher aqui (teste, cota grátis, preços)_. Depois, atualize o kit, o post 01 e os prints de planos.
 
-O post 01 (legenda e slide 6) já usa "5 agendamentos por profissional": confirme antes de publicar.
-
 ## Funcionalidades
 
 | Funcionalidade | Pode divulgar? | Observação |
 |---|---|---|
 | Agenda e agendamento online | Sim | |
-| Check-in por QR Code e fila da recepção | Sim | |
+| Check-in por QR Code e fila da recepção | Confirmar | Fluxo (Lucas, 26/12): a clínica mostra o QR Code e o paciente lê, ou o atendente coloca na fila. No código: o check-in feito pelo paciente é recusado (`canCheckIn` não inclui PATIENT) e a recepção só tem o campo de token, sem botão para pôr na fila. Testar ou corrigir antes de publicar |
 | Anamnese, prontuário e exames | Sim | |
 | Pagamento por Mercado Pago | Sim | |
 | Financeiro e analytics | Sim | Valores dos prints são de teste |
