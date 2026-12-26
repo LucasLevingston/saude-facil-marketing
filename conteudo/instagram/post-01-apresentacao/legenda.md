@@ -1,30 +1,22 @@
-# Post 01 — Apresentação (carrossel, 6 slides, fixar no topo do perfil)
-
-**Formato:** carrossel 1080 × 1350 · **Pilar:** 5 (oferta e convite) + apresentação · **Publicar:** primeiro post do perfil, fixado
+# Post 01: apresentação (carrossel, 6 slides, fixar no topo do perfil)
 
 ## Legenda
 
 Chegou o Saúde Fácil ✓
 
-A plataforma que junta agenda, recepção e prontuário, para você parar de administrar papel e voltar a cuidar de gente.
+Agenda, recepção e prontuário num lugar só.
+O paciente marca e paga pelo celular e, na chegada, entra na fila com o QR Code.
+Para quem atende sozinho e para clínicas com equipe.
 
-→ O paciente marca e paga pelo celular
-→ Na chegada, mostra o QR Code e entra na fila
-→ Você atende com anamnese, prontuário e exames num lugar só
+Comece grátis: link na bio.
 
-Para quem atende sozinho e para clínicas com equipe. Comece grátis: 5 agendamentos por profissional, no link da bio.
+#SaudeFacil #gestaodeclinicas #consultorio #agendaonline
 
-#SaudeFacil #gestaodeclinicas #agendaonline #prontuarioeletronico #consultorio
+## Texto alternativo
 
-## Texto alternativo (acessibilidade, por slide)
-
-1. Capa azul-escura com o texto "Sua clínica organizada. Seu paciente sem fila." e uma grade de cruzes que viram sinais de confirmação.
-2. Lista riscada: agenda no caderno, confirmação no WhatsApp um por um, fila na recepção. Abaixo: "Dá para ser mais fácil."
-3. Celular com a tela de agendamento do Saúde Fácil: escolher profissional, data e horário, presencial ou on-line.
-4. Cartão com QR Code e o selo "Você está na fila", com os status agendado, na fila, em atendimento e concluído.
-5. Painel do profissional no computador: resumo do dia e lista de próximas consultas, com dados ilustrativos.
-6. "Comece grátis." Cinco círculos com check: 5 agendamentos por profissional, sem pagar nada. Botão "Toque no link da bio".
-
-## Primeiro comentário (opcional)
-
-Ficou com dúvida? Comenta AGENDA que a gente te mostra como fica a sua. (Só use se você ou uma automação for responder a quem comentar.)
+1. Capa azul-escura: "Sua clínica organizada. Seu paciente sem fila.", sobre uma grade de cruzes que viram sinais de confirmação.
+2. Lista riscada: agenda no caderno, WhatsApp um por um, fila na recepção. Abaixo: "Dá para ser mais fácil."
+3. Celular com a tela de agendamento: escolher profissional, data e horário. Pagamento por Pix ou cartão.
+4. QR Code com o aviso "Você está na fila" e as etapas do atendimento.
+5. Painel do profissional com o resumo do dia e as próximas consultas, com dados ilustrativos.
+6. "Comece grátis. Toque no link da bio."
