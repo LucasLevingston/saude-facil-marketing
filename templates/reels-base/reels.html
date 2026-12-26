@@ -1,0 +1,54 @@
+<!doctype html>
+<!-- Modelo de Reels nos dois temas. reels.html?tema=claro (padrão) ou ?tema=escuro.
+     3 cenas: gancho · tela do sistema · assinatura (sempre escura). Troque textos, prints e tempos em C. -->
+<html lang="pt-BR" data-tema="claro"><head><meta charset="utf-8"><title>Reels base — claro e escuro</title>
+<script>const T=new URLSearchParams(location.search).get('tema'); if(T==='escuro')document.documentElement.dataset.tema='escuro';</script>
+<link rel="stylesheet" href="../brand.css"><link rel="stylesheet" href="../temas.css">
+<script src="../brand.js"></script><script src="../motion.js"></script>
+<style>
+html,body{width:1080px;height:1920px}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;background:var(--fundo)}
+.sc{position:absolute;inset:0;background:var(--fundo);color:var(--texto)}
+.c{position:absolute;left:140px;right:140px;text-align:center}
+.ac{color:var(--acento)} .rot{font-size:24px;color:var(--rotulo)}
+.fone{position:absolute;left:260px;top:600px;width:560px;height:900px;border-radius:60px;padding:14px;background:var(--moldura);box-shadow:0 0 0 2px var(--contorno),var(--sombra)}
+.tela{width:532px;height:872px;border-radius:46px;overflow:hidden}
+/* recorte: tira a barra de rolagem (direita) e o rodapé com o botão do modo dev */
+.tela img{width:562px;display:block}
+</style></head><body><div id="root">
+
+<div id="A" class="sc">
+  <div id="cruzes1" class="abs" style="left:60px;top:250px"></div><div id="cruzes2" class="abs" style="left:60px;top:1330px"></div>
+  <p id="Al" class="c mono rot" style="top:690px">Pergunta rápida</p>
+  <div class="c" style="top:760px;font-weight:800;font-size:116px;line-height:1.02;letter-spacing:-.045em"><div id="A1">Sua agenda</div><div id="A2">ainda mora</div><div id="A3" class="ac">no caderno?</div></div>
+</div>
+
+<div id="B" class="sc">
+  <div id="B1" class="c h-l" style="top:330px">Todas as consultas<br><span class="ac">numa tela só.</span></div>
+  <div id="fone" class="fone"><div class="tela">
+    <img class="so-claro" src="../../screenshots/features/agenda/light-mobile.png" alt="">
+    <img class="so-escuro" src="../../screenshots/features/agenda/dark-mobile.png" alt=""></div></div>
+</div>
+
+<div id="E" class="sc assina">
+  <div id="grade" class="abs" style="left:72px;top:360px"></div>
+  <div id="E1" class="c h-xl" style="top:760px">Agenda<br><span class="ac">organizada.</span></div>
+  <div id="E2" class="abs" style="left:0;right:0;top:1090px;display:flex;justify-content:center"><span style="padding:26px 44px;border-radius:999px;border:2px solid var(--resolvido);font-weight:700;font-size:34px">Comece grátis · link na bio</span></div>
+  <div id="E3" class="abs" style="left:0;right:0;top:1290px;display:flex;justify-content:center"><img src="../../assets/logo/logo-horizontal-dark.svg" style="height:64px" alt="Saúde Fácil"></div>
+</div>
+</div>
+<script>
+const $=i=>document.getElementById(i), css=getComputedStyle(document.documentElement);
+const cor=css.getPropertyValue('--marca').trim(), op=+css.getPropertyValue('--marca-op');
+scatterField($('cruzes1'),{w:960,h:360,n:38,r:14,sw:3,seed:4,color:cor,op}); scatterField($('cruzes2'),{w:960,h:260,n:28,r:14,sw:3,seed:8,color:cor,op});
+markField($('grade'),{cols:14,rows:4,gap:71,r:10,sw:2.6,seed:9,t:()=>1});
+const C={a:.05,b:3,e:7.2,fim:10.5};           // tempos das cenas, em segundos
+function render(t){
+  M.apply($('A'),M.fx.scene(t,0,C.b,{first:true})); M.apply($('B'),M.fx.scene(t,C.b,C.e)); M.apply($('E'),M.fx.scene(t,C.e,C.fim,{last:true}));
+  M.apply($('cruzes1'),M.fx.drift(t,{depth:1})); M.apply($('cruzes2'),M.fx.drift(t,{depth:1.4,phase:2}));
+  M.fadeUp($('Al'),t-C.a,{dy:20}); ['A1','A2','A3'].forEach((k,i)=>M.focusIn($(k),t-C.a-.12-i*.22,{dy:40}));
+  M.focusIn($('B1'),t-C.b-.1,{dy:36}); M.fadeUp($('fone'),t-C.b-.38,{dy:260,spring:'lento'});
+  M.maskReveal($('grade'),t-C.e-.15,{dir:'right',dur:.7}); M.focusIn($('E1'),t-C.e-.3,{dy:40}); M.scaleIn($('E2'),t-C.e-.8); M.fadeUp($('E3'),t-C.e-1.1,{dy:20});
+}
+render(0);
+</script></body></html>

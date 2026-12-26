@@ -1,0 +1,206 @@
+{
+ "_cues": "gerado pelo agente de motion; instantes casados com const C em reels.html",
+ "duration": 22.2,
+ "voice": [
+  {
+   "file": "audio/01.wav",
+   "at": 0.5
+  },
+  {
+   "file": "audio/02.wav",
+   "at": 3.96
+  },
+  {
+   "file": "audio/03.wav",
+   "at": 6.26
+  },
+  {
+   "file": "audio/04.wav",
+   "at": 9.18
+  },
+  {
+   "file": "audio/05.wav",
+   "at": 13.24
+  },
+  {
+   "file": "audio/06.wav",
+   "at": 16.33
+  }
+ ],
+ "sfx": [
+  {
+   "file": "audio/sfx/swoosh.wav",
+   "at": 0.0,
+   "gain_db": -16,
+   "_cue": "gancho: cruzes focam"
+  },
+  {
+   "file": "audio/sfx/tick.wav",
+   "at": 0.5,
+   "gain_db": -18,
+   "_cue": "linha 1 do gancho"
+  },
+  {
+   "file": "audio/sfx/tick.wav",
+   "at": 1.51,
+   "gain_db": -18,
+   "_cue": "linha 2"
+  },
+  {
+   "file": "audio/sfx/tick.wav",
+   "at": 2.4,
+   "gain_db": -18,
+   "_cue": "linha 3"
+  },
+  {
+   "file": "audio/sfx/pop.wav",
+   "at": 2.9,
+   "gain_db": -15,
+   "_cue": "chip Sim"
+  },
+  {
+   "file": "audio/sfx/pop.wav",
+   "at": 3.02,
+   "gain_db": -17,
+   "_cue": "chip Já resolvi"
+  },
+  {
+   "file": "audio/sfx/swoosh.wav",
+   "at": 3.6,
+   "gain_db": -14,
+   "_cue": "crossfade A→L"
+  },
+  {
+   "file": "audio/sfx/pop.wav",
+   "at": 3.98,
+   "gain_db": -16,
+   "_cue": "cruz da logo cresce"
+  },
+  {
+   "file": "audio/sfx/shimmer.wav",
+   "at": 4.85,
+   "gain_db": -12,
+   "_cue": "check da logo + onda + partículas"
+  },
+  {
+   "file": "audio/sfx/swoosh.wav",
+   "at": 5.9,
+   "gain_db": -14,
+   "_cue": "crossfade L→B + celular sobe"
+  },
+  {
+   "file": "audio/sfx/tick.wav",
+   "at": 9.15,
+   "gain_db": -18,
+   "_cue": "troca de título (A recepção lê)"
+  },
+  {
+   "file": "audio/sfx/scan.wav",
+   "at": 9.33,
+   "gain_db": -16,
+   "_cue": "linha de leitura no QR"
+  },
+  {
+   "file": "audio/sfx/chime.wav",
+   "at": 10.79,
+   "gain_db": -12,
+   "_cue": "check no QR + onda + partículas"
+  },
+  {
+   "file": "audio/sfx/pop.wav",
+   "at": 11.24,
+   "gain_db": -16,
+   "_cue": "selo Você está na fila"
+  },
+  {
+   "file": "audio/sfx/glint.wav",
+   "at": 11.59,
+   "gain_db": -17,
+   "_cue": "brilho no selo"
+  },
+  {
+   "file": "audio/sfx/swoosh.wav",
+   "at": 12.88,
+   "gain_db": -13,
+   "_cue": "crossfade B→D"
+  },
+  {
+   "file": "audio/sfx/blip.wav",
+   "at": 13.75,
+   "gain_db": -12,
+   "_cue": "linha Maria entra no painel"
+  },
+  {
+   "file": "audio/sfx/glint.wav",
+   "at": 14.3,
+   "gain_db": -16,
+   "_cue": "onda + brilho na linha nova"
+  },
+  {
+   "file": "audio/sfx/swoosh.wav",
+   "at": 15.97,
+   "gain_db": -14,
+   "_cue": "crossfade D→E"
+  },
+  {
+   "file": "audio/sfx/pop.wav",
+   "at": 17.03,
+   "gain_db": -17,
+   "_cue": "campo de comentário"
+  },
+  {
+   "file": "audio/sfx/tick.wav",
+   "at": 17.99,
+   "gain_db": -14,
+   "_cue": "F"
+  },
+  {
+   "file": "audio/sfx/tick.wav",
+   "at": 18.14,
+   "gain_db": -14,
+   "_cue": "I"
+  },
+  {
+   "file": "audio/sfx/tick.wav",
+   "at": 18.29,
+   "gain_db": -14,
+   "_cue": "L"
+  },
+  {
+   "file": "audio/sfx/tick.wav",
+   "at": 18.44,
+   "gain_db": -14,
+   "_cue": "A"
+  },
+  {
+   "file": "audio/sfx/riser.wav",
+   "at": 18.66,
+   "gain_db": -17,
+   "_cue": "subida até o CTA"
+  },
+  {
+   "file": "audio/sfx/pop.wav",
+   "at": 18.69,
+   "gain_db": -14,
+   "_cue": "enviar + onda"
+  },
+  {
+   "file": "audio/sfx/shimmer.wav",
+   "at": 19.38,
+   "gain_db": -14,
+   "_cue": "CTA Comece grátis"
+  },
+  {
+   "file": "audio/sfx/glint.wav",
+   "at": 19.85,
+   "gain_db": -17,
+   "_cue": "brilho no CTA"
+  }
+ ],
+ "pad": {
+  "file": "audio/sfx/pad.wav",
+  "gain_db": -22,
+  "duck_db": -8
+ },
+ "voice_gain_db": 0
+}

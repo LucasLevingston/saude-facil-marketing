@@ -25,7 +25,7 @@ Atualizado em: 2026-12-25
 
 ## 3. Telemedicina (Plano Pro+)
 
-**O que é:** Consulta por vídeo integrada — sem Zoom, sem link externo.
+**O que é:** Consulta por vídeo integrada. **Não divulgar ainda:** ver `dados/produto.md`.
 **Rota:** `/dashboard/appointments/[id]` → botão de vídeo
 **Screenshot-chave:** tela de consulta com botão "Iniciar videochamada"
 **Ângulo de conteúdo:** "Atenda de qualquer lugar. Consulta por vídeo em 1 clique"
@@ -43,16 +43,16 @@ Atualizado em: 2026-12-25
 
 ## 5. Notificações Automáticas
 
-**O que é:** Lembretes de consulta por email/SMS para paciente e profissional.
+**O que é:** Lembretes de consulta por e-mail e WhatsApp (confirmar em produção; não há SMS).
 **Rota:** configurações de notificação
 **Screenshot-chave:** sino com notificações + configurações de alerta
-**Ângulo de conteúdo:** "Reduza faltas em até 40% com lembretes automáticos"
+**Ângulo de conteúdo:** "O lembrete sai sozinho. Você só atende."
 
 ---
 
 ## 6. Planos e Assinatura
 
-**O que é:** 4 planos profissionais + 1 plano clínica. Trial 7 dias grátis.
+**O que é:** 4 planos profissionais + 1 plano clínica. Teste e preços pendentes: ver `dados/produto.md`.
 **Rota:** `/pricing`
 **Screenshot-chave:** página de preços com toggle anual/mensal
 **Ângulo de conteúdo:** "Comece grátis. Sem cartão de crédito"

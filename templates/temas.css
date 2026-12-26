@@ -1,0 +1,15 @@
+/* Saúde Fácil — tema claro e escuro das peças animadas.
+   Use <html data-tema="claro|escuro"> e só estas variáveis nas cenas; nunca um hex solto.
+   A cena final (.assina) é escura nos dois temas: é a assinatura da marca. */
+:root,[data-tema="claro"]{
+  --fundo:#f0f9ff; --texto:#052f4a; --acento:#0069a8; --rotulo:rgba(5,47,74,.62);
+  --marca:#052f4a; --marca-op:.18; --resolvido:#59a7be;
+  --moldura:#052f4a; --contorno:transparent; --sombra:0 40px 90px rgba(5,47,74,.20);
+}
+[data-tema="escuro"],.assina{
+  --fundo:#052f4a; --texto:#fff; --acento:#74d4ff; --rotulo:rgba(183,211,227,.85);
+  --marca:#74d4ff; --marca-op:.30; --resolvido:#59a7be;
+  --moldura:#0b1c28; --contorno:rgba(116,212,255,.38); --sombra:0 40px 90px rgba(0,0,0,.35);
+}
+/* prints em par: só aparece o que combina com o tema */
+[data-tema="claro"] .so-escuro,[data-tema="escuro"] .so-claro{display:none!important}

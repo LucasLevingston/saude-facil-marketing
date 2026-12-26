@@ -1,0 +1,156 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><title>Reels 02 — check-in narrado</title>
+<link rel="stylesheet" href="../brand.css"><script src="../brand.js"></script><script src="../motion.js"></script>
+<style>html,body{width:1080px;height:1920px} .sc{position:absolute;inset:0;opacity:0;transform-origin:50% 45%} .fx{position:absolute;width:0;height:0;pointer-events:none} .c{position:absolute;left:0;right:0;text-align:center}
+.chipq{display:flex;align-items:center;gap:14px;padding:22px 34px;border-radius:999px;background:#fff;border:2px solid rgba(5,47,74,.12);font-weight:700;font-size:34px;color:#052f4a;box-shadow:0 14px 30px rgba(5,47,74,.08)}
+.dot{width:22px;height:22px;border-radius:22px;border:2.5px solid #0069a8}</style></head>
+<body><div id="root" style="position:relative;width:1080px;height:1920px;overflow:hidden;background:#f0f9ff">
+
+<div id="A" class="sc" style="background:#f0f9ff">
+ <div id="scatter" style="position:absolute;left:60px;top:250px"></div><div id="scatter2" style="position:absolute;left:60px;top:1420px"></div>
+ <p id="Alab" class="c mono" style="top:660px;font-size:24px;color:rgba(5,47,74,.55)">Pergunta rápida</p>
+ <div class="c" style="top:730px;padding-right:60px;font-weight:800;font-size:108px;line-height:1.04;letter-spacing:-.05em;color:#052f4a">
+  <div id="A1">Sua recepção</div><div id="A2">ainda tem fila</div><div id="A3" style="color:#0069a8">e ficha de papel?</div></div>
+ <div style="position:absolute;left:0;right:0;top:1150px;display:flex;justify-content:center;gap:26px">
+  <div id="q1" class="chipq"><span class="dot"></span>Sim, todo dia</div><div id="q2" class="chipq"><span class="dot"></span>Já resolvi</div></div>
+ <p id="Aq" class="c mono" style="top:1290px;font-size:22px;color:rgba(5,47,74,.55)">E aí, qual é a sua?</p>
+</div>
+
+<div id="L" class="sc" style="background:#f0f9ff">
+ <div id="logofx" class="fx" style="left:530px;top:770px"></div>
+ <div id="logo" style="position:absolute;left:390px;top:620px"><svg width="300" height="300" viewBox="0 0 120 120" aria-hidden="true"><defs>
+<linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#00a6f4"/><stop offset=".5" stop-color="#0069a8"/><stop offset="1" stop-color="#052f4a"/></linearGradient>
+<linearGradient id="lk" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#59a7be"/><stop offset="1" stop-color="#00a6f4"/></linearGradient></defs>
+<g id="lcross" fill="url(#lg)"><rect x="38" y="10" width="36" height="100" rx="12"/><rect x="6" y="42" width="100" height="36" rx="12"/></g>
+<path id="lgap" d="M33 60l16 16 52-55" fill="none" stroke="#f0f9ff" stroke-width="17" stroke-linecap="round" stroke-linejoin="round" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/>
+<path id="lchk" d="M33 60l16 16 52-55" fill="none" stroke="url(#lk)" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/></svg></div>
+ <p class="c" style="top:990px;font-size:96px;line-height:1;letter-spacing:-.04em"><span id="w1" style="font-weight:800;color:#052f4a">Saúde</span> <span id="w2" style="font-weight:500;color:#0069a8">Fácil</span></p>
+ <p id="Llab" class="c mono" style="top:1130px;font-size:24px;color:rgba(5,47,74,.55)">Olha só como fica</p>
+</div>
+
+<div id="B" class="sc" style="background:#f0f9ff">
+ <div id="Bh1" class="c h-l" style="top:330px;color:#052f4a">O paciente chega e<br><span class="accent-light">mostra o QR Code.</span></div>
+ <div id="Bh2" class="c h-l" style="top:330px;opacity:0;color:#052f4a">A recepção lê<br><span class="accent-light">o código.</span></div>
+ <div id="Bh3" class="c h-l" style="top:330px;opacity:0;color:#052f4a">E pronto:<br><span class="accent-light">já está na fila.</span></div>
+ <div id="card" style="position:absolute;left:250px;top:640px;width:580px;height:860px;border-radius:64px;background:#052f4a;padding:16px;box-shadow:0 40px 90px rgba(5,47,74,.22)">
+  <div style="position:relative;width:548px;height:828px;border-radius:50px;background:#fff;display:flex;flex-direction:column;align-items:center;padding-top:70px;gap:34px;overflow:hidden">
+   <img src="../../assets/logo/logo-horizontal.svg" style="height:44px">
+   <p class="mono" style="font-size:20px;color:rgba(5,47,74,.55)">Seu check-in · 14:30</p>
+   <div style="position:relative;width:378px;height:378px"><svg width="378" height="378" viewBox="0 0 378 378" aria-hidden="true"><rect x="145.5" y="1.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="163.5" y="1.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="199.5" y="1.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="145.5" y="19.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="163.5" y="19.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="199.5" y="19.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="217.5" y="19.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="145.5" y="37.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="163.5" y="37.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="181.5" y="37.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="217.5" y="37.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="145.5" y="55.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="217.5" y="55.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="163.5" y="73.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="199.5" y="73.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="217.5" y="73.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="145.5" y="91.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="163.5" y="91.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="199.5" y="91.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="163.5" y="109.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="199.5" y="109.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="217.5" y="109.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="145.5" y="127.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="181.5" y="127.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="199.5" y="127.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="1.5" y="145.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="19.5" y="145.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="73.5" y="145.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="163.5" y="145.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="199.5" y="145.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="217.5" y="145.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="253.5" y="145.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="271.5" y="145.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="289.5" y="145.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="1.5" y="163.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="73.5" y="163.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="127.5" y="163.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="163.5" y="163.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="253.5" y="163.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="271.5" y="163.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="307.5" y="163.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="325.5" y="163.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="343.5" y="163.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="361.5" y="163.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="1.5" y="181.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="37.5" y="181.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="55.5" y="181.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="73.5" y="181.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="109.5" y="181.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="127.5" y="181.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="217.5" y="181.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="235.5" y="181.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="253.5" y="181.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="307.5" y="181.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="325.5" y="181.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="343.5" y="181.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="361.5" y="181.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="1.5" y="199.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="37.5" y="199.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="55.5" y="199.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="73.5" y="199.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="91.5" y="199.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="217.5" y="199.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="307.5" y="199.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="325.5" y="199.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="343.5" y="199.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="1.5" y="217.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="19.5" y="217.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="37.5" y="217.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="55.5" y="217.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="73.5" y="217.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="91.5" y="217.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="109.5" y="217.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="127.5" y="217.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="145.5" y="217.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="163.5" y="217.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="181.5" y="217.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="235.5" y="217.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="253.5" y="217.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="271.5" y="217.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="289.5" y="217.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="307.5" y="217.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="361.5" y="217.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="145.5" y="235.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="163.5" y="235.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="181.5" y="235.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="199.5" y="235.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="217.5" y="235.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="253.5" y="235.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="271.5" y="235.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="325.5" y="235.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="361.5" y="235.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="217.5" y="253.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="235.5" y="253.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="253.5" y="253.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="325.5" y="253.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="343.5" y="253.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="235.5" y="271.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="271.5" y="271.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="289.5" y="271.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="307.5" y="271.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="325.5" y="271.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="343.5" y="271.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="163.5" y="289.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="235.5" y="289.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="253.5" y="289.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="271.5" y="289.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="289.5" y="289.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="307.5" y="289.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="145.5" y="307.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="199.5" y="307.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="289.5" y="307.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="307.5" y="307.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="343.5" y="307.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="163.5" y="325.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="181.5" y="325.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="235.5" y="325.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="253.5" y="325.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="271.5" y="325.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="325.5" y="325.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="163.5" y="343.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="199.5" y="343.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="217.5" y="343.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="307.5" y="343.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="361.5" y="343.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="145.5" y="361.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="163.5" y="361.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="181.5" y="361.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="217.5" y="361.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="235.5" y="361.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="253.5" y="361.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="289.5" y="361.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="307.5" y="361.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="361.5" y="361.5" width="15" height="15" rx="3" fill="#052f4a"/><rect x="0" y="0" width="126" height="126" rx="10" fill="#052f4a"/><rect x="18" y="18" width="90" height="90" rx="6" fill="#fff"/><rect x="36" y="36" width="54" height="54" rx="4" fill="#052f4a"/><rect x="252" y="0" width="126" height="126" rx="10" fill="#052f4a"/><rect x="270" y="18" width="90" height="90" rx="6" fill="#fff"/><rect x="288" y="36" width="54" height="54" rx="4" fill="#052f4a"/><rect x="0" y="252" width="126" height="126" rx="10" fill="#052f4a"/><rect x="18" y="270" width="90" height="90" rx="6" fill="#fff"/><rect x="36" y="288" width="54" height="54" rx="4" fill="#052f4a"/></svg>
+     <div id="scan" style="position:absolute;left:-20px;right:-20px;height:6px;border-radius:6px;background:#59a7be;box-shadow:0 0 28px 8px rgba(89,167,190,.45);opacity:0"></div>
+     <div id="ok" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;opacity:0">
+       <div style="width:220px;height:220px;border-radius:220px;background:#59a7be;display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 18px rgba(255,255,255,.9)"><svg width="130" height="130" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>
+     <div id="okfx" class="fx" style="left:189px;top:189px"></div>
+   </div>
+   <p style="font-weight:700;font-size:32px;color:#052f4a">Maria Exemplo</p>
+   <div id="pill" style="position:relative;overflow:hidden;display:flex;align-items:center;gap:12px;padding:16px 28px;border-radius:999px;background:#e3f4fb;color:#0069a8;font-weight:800;font-size:28px;opacity:0"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7" fill="none" stroke="#0069a8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>Você está na fila</div>
+  </div></div>
+</div>
+
+<div id="D" class="sc" style="background:#052f4a">
+ <div id="Dh" class="c h-l" style="top:330px;padding-right:60px;font-size:72px;color:#fff">E o painel atualiza<br><span class="accent-dark">na hora, pra toda a equipe.</span></div>
+ <div id="panel" style="position:absolute;left:90px;right:150px;top:720px;border-radius:40px;background:#fff;overflow:hidden">
+  <div style="display:flex;justify-content:space-between;align-items:center;padding:30px">
+   <span style="font-weight:800;font-size:34px;color:#052f4a;letter-spacing:-.02em">Fila de hoje</span>
+   <span id="live" class="mono" style="display:flex;align-items:center;gap:10px;font-size:18px;color:rgba(5,47,74,.55)"><span id="livedot" style="width:12px;height:12px;border-radius:12px;background:#59a7be"></span>Tempo real</span></div>
+  <div style="display:flex;align-items:center;gap:22px;padding:26px 30px;border-top:1px solid rgba(5,47,74,.1)"><span class="mono" style="font-size:20px;color:rgba(5,47,74,.55);width:80px">13:30</span><span style="flex:1;font-weight:600;font-size:30px;color:#052f4a">Carlos Exemplo</span><span style="padding:10px 18px;border-radius:999px;font-weight:700;font-size:22px;background:#e6f4f7;color:#2f7f96">Concluído</span></div><div style="display:flex;align-items:center;gap:22px;padding:26px 30px;border-top:1px solid rgba(5,47,74,.1)"><span class="mono" style="font-size:20px;color:rgba(5,47,74,.55);width:80px">14:00</span><span style="flex:1;font-weight:600;font-size:30px;color:#052f4a">João Exemplo</span><span style="padding:10px 18px;border-radius:999px;font-weight:700;font-size:22px;background:#e3f4fb;color:#0069a8">Em atendimento</span></div><div style="display:flex;align-items:center;gap:22px;padding:26px 30px;border-top:1px solid rgba(5,47,74,.1)"><span class="mono" style="font-size:20px;color:rgba(5,47,74,.55);width:80px">14:15</span><span style="flex:1;font-weight:600;font-size:30px;color:#052f4a">Ana Exemplo</span><span style="padding:10px 18px;border-radius:999px;font-weight:700;font-size:22px;background:#fff4e0;color:#9a5b00">Na fila</span></div>
+  <div id="newrow" style="display:flex;align-items:center;gap:22px;padding:0 30px;height:0;overflow:hidden;border-top:1px solid rgba(5,47,74,.1);background:#f0f9ff">
+   <span class="mono" style="font-size:20px;color:rgba(5,47,74,.55);width:80px">14:30</span><span style="flex:1;font-weight:700;font-size:30px;color:#052f4a">Maria Exemplo</span>
+   <span id="mchip" style="padding:10px 18px;border-radius:999px;font-weight:700;font-size:22px;background:#fff4e0;color:#9a5b00">Na fila</span></div>
+ </div>
+ <p id="Dlab" class="c mono" style="top:1430px;font-size:22px;color:rgba(183,211,227,.8)">Recepção · profissional · gestor</p>
+ <div id="rowfx" class="fx" style="left:0;top:0"></div>
+</div>
+
+<div id="E" class="sc" style="background:#052f4a">
+ <div id="grid" style="position:absolute;left:72px;top:330px"></div>
+ <div class="c" style="top:690px;font-weight:800;font-size:116px;line-height:1.0;letter-spacing:-.05em;color:#fff"><div id="E1">Quer isso na</div><div id="E2" style="color:#74d4ff">sua clínica?</div></div>
+ <div id="cbox" style="position:absolute;left:150px;right:150px;top:1010px;height:110px;border-radius:999px;background:#fff;display:flex;align-items:center;padding:0 22px 0 40px;gap:18px">
+  <span style="font-weight:500;font-size:34px;color:rgba(5,47,74,.4)" id="cph">Adicione um comentário…</span>
+  <span id="ctxt" style="font-weight:800;font-size:44px;color:#052f4a;letter-spacing:.02em"></span><span id="caret" style="width:4px;height:46px;background:#0069a8"></span>
+  <span style="flex:1"></span>
+  <span id="csend" style="position:relative;width:72px;height:72px;border-radius:72px;background:#59a7be;display:flex;align-items:center;justify-content:center"><svg width="34" height="34" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="#052f4a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span id="sendfx" class="fx" style="left:50%;top:50%"></span></span></div>
+ <p id="Ehint" class="c mono" style="top:1150px;font-size:24px;color:rgba(183,211,227,.85)">Comenta FILA aqui embaixo</p>
+ <div id="Ecta" style="position:absolute;left:50%;top:1250px;transform:translateX(-50%);overflow:hidden;display:flex;align-items:center;gap:14px;padding:24px 40px;border-radius:999px;border:2px solid #59a7be;color:#fff;font-weight:700;font-size:32px;white-space:nowrap">Comece grátis · link na bio</div>
+ <img id="Elogo" src="../../assets/logo/logo-horizontal-dark.svg" style="position:absolute;left:50%;top:1400px;height:56px;transform:translateX(-50%)">
+</div>
+</div>
+<script>
+const TL={"lines": [{"s": 0.5, "d": 2.73, "pause": 0}, {"s": 3.96, "d": 1.95, "pause": 0}, {"s": 6.26, "d": 2.52, "pause": 0}, {"s": 9.18, "d": 3.66, "pause": 1.61}, {"s": 13.24, "d": 2.64, "pause": 0}, {"s": 16.33, "d": 4.94, "pause": 0}], "typeAt": 17.84, "ctaAt": 19.38, "end": 22.2}; const Ln=TL.lines;
+const $=id=>document.getElementById(id);
+scatterField($('scatter'),{w:960,h:360,n:38,r:14,sw:3,seed:4,color:'#052f4a',op:.18});scatterField($('scatter2'),{w:960,h:300,n:32,r:14,sw:3,seed:8,color:'#052f4a',op:.18});
+const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)), E=x=>1-Math.pow(1-cl(x),3), EIO=x=>{x=cl(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2}, B=x=>{x=cl(x);const c1=1.70158,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2)};
+const seg=(t,a,b)=>cl((t-a)/(b-a));
+const gridEl=$('grid'); let lastG=-1;
+function drawGrid(v){const q=Math.round(v*30)/30; if(q===lastG)return; lastG=q; gridEl.innerHTML='';markField(gridEl,{cols:14,rows:4,gap:71,r:10,sw:2.6,seed:9,plusOp:.32,t:(i,j,c,r)=>((q*1.25)*(c+6)-i-j*.35-1)>0.5?1:0})}
+// cena i começa um pouco antes da fala i
+// ── Linha do tempo de cenas: cena i começa 0,25 s antes da fala que a abre ──
+const S=Ln.map(l=>l.s-0.25); S.push(TL.end); const XF=.42;            // crossfade de 420 ms
+const SC=[['A',-1,S[1],{first:true}],['L',S[1],S[2]],['B',S[2],S[4],{xf:.34}],['D',S[4],S[5],{xf:.34}],['E',S[5],TL.end,{last:true}]];
+const l0=Ln[0],l1=Ln[1],l2=Ln[2],l3=Ln[3],l4=Ln[4],l5=Ln[5], p3=l3.s+l3.pause;
+// ── CUES do agente de motion (s). Os sons em mix.json usam os mesmos instantes. ──
+const C={
+ A1:l0.s, A2:l0.s+l0.d*.33, A3:l0.s+l0.d*.62,          // linhas do gancho junto da voz
+ chips:l0.s+l0.d*.62+.5, Aq:l0.s+l0.d*.62+.8,          // enquete entra depois da 3ª linha, antes da troca de cena
+ cross:l1.s+.02, chkA:l1.s+.34, chkZ:l1.s+.89, words:l1.s+1.04, Llab:l1.s+.9,   // cruz só depois que o gancho saiu
+ card:l2.s+.05, Bh1:l2.s-.1, Bh2:l3.s-.03, scanA:l3.s+.15, scanZ:p3-.05, ok:p3, Bh3:p3+.13, pill:p3+.45, pillSweep:p3+.8,
+ Dh:S[4]+.11, panel:S[4]+.34+.05, outB:S[4]-.2, outD:S[5]-.2, row:l4.s+.51, rowOk:l4.s+1.06, Dlab:l4.s+1.51,
+ E1:l5.s-.1, E2:l5.s+.12, cbox:l5.s+.7, Ehint:TL.typeAt-.3, type:TL.typeAt, send:TL.typeAt+.85,
+ cta:TL.ctaAt, logo:TL.ctaAt+.35, ctaSweep:TL.ctaAt+.47,
+};
+function render(t){
+ for(const [id,a,b,o] of SC) M.apply($(id),M.fx.scene(t,a,b,Object.assign({xf:XF},o||{})));
+ // A — gancho: o campo de cruzes já entra no quadro 0 (foco + leve recuo), deriva devagar e se abre na saída (parallax)
+ const ax=M.ease.inOut(M.seg(t,S[1],S[1]+XF));
+ const zin=1+.06*(1-M.spring(t,'lento'));
+ M.apply($('scatter'),M.fx.blurIn(t,{blur:12,dur:.7,keepOpacity:true}),M.fx.drift(t,{depth:1,speed:.9}),{transform:`translateY(${-70*ax}px) scale(${zin})`});
+ M.apply($('scatter2'),M.fx.blurIn(t,{blur:12,dur:.7,keepOpacity:true}),M.fx.drift(t,{depth:1.3,speed:.8,phase:2}),{transform:`translateY(${70*ax}px) scale(${zin})`});
+ M.fadeUp($('Alab'),t-.08,{dy:20});
+ M.focusIn($('A1'),t-C.A1,{dy:44}); M.focusIn($('A2'),t-C.A2,{dy:44}); M.focusIn($('A3'),t-C.A3,{dy:44});
+ M.scaleIn($('q1'),t-C.chips,{from:.82}); M.scaleIn($('q2'),t-C.chips-M.stagger(1,.12),{from:.82});
+ M.fadeUp($('Aq'),t-C.Aq,{dy:16});
+ // L — cruz cresce com mola, o check se desenha, onda + partículas confirmam
+ $('lcross').style.transformOrigin='56px 60px'; M.scaleIn($('lcross'),t-C.cross,{from:.7});
+ const ck=M.ease.inOut(M.seg(t,C.chkA,C.chkZ)); $('lgap').style.strokeDashoffset=1-ck; $('lchk').style.strokeDashoffset=1-ck;
+ M.ripple($('logofx'),t-C.chkZ,{w:250,scale:1.55,rings:2,gap:.14,dur:.7,op:.45,width:3});
+ M.particles($('logofx'),t-C.chkZ,{n:8,seed:5,r0:120,dist:80,size:9,op:.42,dur:.8});
+ M.focusIn($('w1'),t-C.words,{dy:22,blur:8}); M.focusIn($('w2'),t-C.words-M.stagger(1,.1),{dy:22,blur:8});
+ M.fadeUp($('Llab'),t-C.Llab,{dy:14});
+ // B — celular sobe com mola lenta; títulos trocam por foco (sai desfocando, entra focando)
+ M.apply($('card'),{transform:`translateY(${(1-M.spring(t-C.card,'lento'))*1300}px)`},M.fx.blurOut(t-C.outB,{dur:.25}));
+ M.apply($('Bh1'),M.fx.fadeUp(t-C.Bh1,{dy:40}),M.fx.blurIn(t-C.Bh1,{keepOpacity:true}),M.fx.blurOut(t-(C.Bh2-.18),{dur:.28}));
+ M.apply($('Bh2'),t<C.Bh2?{opacity:0}:M.fx.fadeUp(t-C.Bh2,{dy:30}),M.fx.blurIn(t-C.Bh2,{keepOpacity:true}),M.fx.blurOut(t-(p3-.06),{dur:.26}));
+ M.apply($('Bh3'),t<C.Bh3?{opacity:0}:M.fx.fadeUp(t-C.Bh3,{dy:30}),M.fx.blurIn(t-C.Bh3,{keepOpacity:true}),M.fx.blurOut(t-C.outB,{dur:.25}));
+ const sp=M.seg(t,C.scanA,C.scanZ); $('scan').style.opacity=sp>0&&sp<1?Math.min(1,Math.sin(Math.PI*sp)*4):0; $('scan').style.top=(M.ease.inOut(sp)*370)+'px';
+ M.scaleIn($('ok'),t-C.ok,{from:.6});
+ M.ripple($('okfx'),t-C.ok-.06,{w:256,scale:1.65,rings:2,gap:.15,dur:.72,op:.5,width:3});
+ M.particles($('okfx'),t-C.ok-.06,{n:10,seed:11,r0:135,dist:100,size:10,op:.5,dur:.85});
+ M.apply($('pill'),M.fx.scaleIn(t-C.pill,{from:.9}),M.fx.blurOut(t-C.outB,{dur:.25}));
+ M.lightSweep($('pill'),t-C.pillSweep,{dur:.7,color:'rgba(255,255,255,.95)',width:.28});
+ // D — título foca, painel sobe; a linha nova abre, confirma com onda em pílula e brilho
+ M.apply($('Dh'),M.fx.fadeUp(t-C.Dh,{dy:36}),M.fx.blurIn(t-C.Dh,{keepOpacity:true}),M.fx.blurOut(t-C.outD,{dur:.25}));
+ M.apply($('panel'),M.fx.fadeUp(t-C.panel,{dy:50}),M.fx.blurOut(t-C.outD,{dur:.25}));
+ const nr=M.ease.inOut(M.seg(t,C.row,C.rowOk)); $('newrow').style.height=(nr*104)+'px';
+ M.apply($('mchip'),M.pulse(t-C.rowOk,{amp:.1,dur:.45}));
+ M.lightSweep($('newrow'),t-C.rowOk,{dur:.65,color:'rgba(116,212,255,.35)',width:.3});
+ if(t>C.rowOk-.05&&t<C.rowOk+1.2){const rr=$('mchip').getBoundingClientRect(),R0=$('root').getBoundingClientRect(),fx=$('rowfx');fx.style.left=(rr.left-R0.left+rr.width/2)+'px';fx.style.top=(rr.top-R0.top+rr.height/2)+'px';
+   M.ripple(fx,t-C.rowOk,{w:Math.round(rr.width),h:Math.round(rr.height),radius:999,scale:1.45,rings:2,gap:.14,dur:.7,op:.55,width:2.5,color:'#74d4ff'});}
+ else M.ripple($('rowfx'),-1,{rings:2});
+ $('livedot').style.opacity=M.breathe(t,{min:.4,period:1.8}).toFixed(3);
+ M.apply($('Dlab'),M.fx.fadeUp(t-C.Dlab,{dy:14}),M.fx.blurOut(t-C.outD,{dur:.25}));
+ // E — grade de cruzes vira checks e sobe devagar (parallax), pergunta foca, comentário digita, CTA brilha
+ if(t>=l5.s-.6) drawGrid(Math.max(0,t-(l5.s-.4)));
+ M.apply($('grid'),M.fx.drift(t,{depth:.8,speed:.6}),{transform:`translateY(${-24*M.ease.out(M.seg(t,S[5],TL.end))}px)`});
+ M.focusIn($('E1'),t-C.E1,{dy:44}); M.focusIn($('E2'),t-C.E2,{dy:44});
+ M.fadeUp($('cbox'),t-C.cbox,{dy:30});
+ const ty0=C.type; const nch=Math.floor(cl((t-ty0)/.6)*4.0001); const word='FILA'.slice(0,nch);
+ $('ctxt').textContent=word; $('cph').style.display=nch>0?'none':'inline';
+ $('caret').style.opacity=(nch<4?1:M.breathe(t-ty0,{min:.2,period:1.1})*(1-M.seg(t,C.send,C.send+.3))).toFixed(3);   // cursor respira, não pisca
+ M.apply($('csend'),M.pulse(t-C.send,{amp:.16,dur:.4}));
+ M.ripple($('sendfx'),t-C.send,{w:72,scale:1.9,rings:1,dur:.6,op:.6,width:2.5,color:'#74d4ff'});
+ M.fadeUp($('Ehint'),t-C.Ehint,{dy:16});
+ M.apply($('Ecta'),{transform:'translateX(-50%)'},M.fx.scaleIn(t-C.cta,{from:.9}),M.fx.fadeUp(t-C.cta,{dy:20}));   // transform base primeiro: o scale fica centrado
+ M.lightSweep($('Ecta'),t-C.ctaSweep,{dur:.75,color:'rgba(116,212,255,.32)',width:.3});
+ M.apply($('Elogo'),{transform:'translateX(-50%)'},M.fx.fadeUp(t-C.logo,{dy:16}));
+}
+render(0);
+</script></body></html>
