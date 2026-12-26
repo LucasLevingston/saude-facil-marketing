@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Saúde Fácil — cores, tipografia e uso</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div style="width: 1200px; height: 620px; box-sizing: border-box; padding: 44px 48px; background: #ffffff; font-family: 'Plus Jakarta Sans', Inter, sans-serif; color: #0f1720; display: flex; flex-direction: column; gap: 36px">
+
+<div style="display: flex; flex-direction: column; gap: 16px">
+<h2 style="margin: 0; font-size: 24px; font-weight: 800; letter-spacing: -0.02em; color: #052f4a">Paleta — extraída do tema da aplicação</h2>
+<div style="display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 16px">
+<div style="display: flex; flex-direction: column; gap: 8px"><div style="height: 96px; border-radius: 14px; background: #052f4a"></div><strong style="font-size: 15px">Azul Profundo</strong><span style="font-size: 13px; color: #4a5a68">#052F4A · texto e fundos escuros</span></div>
+<div style="display: flex; flex-direction: column; gap: 8px"><div style="height: 96px; border-radius: 14px; background: #0069a8"></div><strong style="font-size: 15px">Azul Saúde</strong><span style="font-size: 13px; color: #4a5a68">#0069A8 · --primary do app</span></div>
+<div style="display: flex; flex-direction: column; gap: 8px"><div style="height: 96px; border-radius: 14px; background: #0084d1"></div><strong style="font-size: 15px">Azul Clínico</strong><span style="font-size: 13px; color: #4a5a68">#0084D1 · --chart-3</span></div>
+<div style="display: flex; flex-direction: column; gap: 8px"><div style="height: 96px; border-radius: 14px; background: #00a6f4"></div><strong style="font-size: 15px">Céu</strong><span style="font-size: 13px; color: #4a5a68">#00A6F4 · brilho do gradiente</span></div>
+<div style="display: flex; flex-direction: column; gap: 8px"><div style="height: 96px; border-radius: 14px; background: #59a7be"></div><strong style="font-size: 15px">Turquesa</strong><span style="font-size: 13px; color: #4a5a68">#59A7BE · --secondary do app</span></div>
+<div style="display: flex; flex-direction: column; gap: 8px"><div style="height: 96px; border-radius: 14px; background: #f0f9ff; box-shadow: inset 0 0 0 1px #d6e6f0"></div><strong style="font-size: 15px">Gelo</strong><span style="font-size: 13px; color: #4a5a68">#F0F9FF · fundos claros</span></div>
+</div>
+</div>
+
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px; flex-grow: 1">
+<div style="background: #f0f9ff; border-radius: 18px; padding: 24px 28px; display: flex; flex-direction: column; gap: 10px">
+<h3 style="margin: 0; font-size: 13px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: #00598a">Tipografia</h3>
+<p style="margin: 0; font-size: 44px; line-height: 1.05; letter-spacing: -0.035em; color: #052f4a"><span style="font-weight: 800">Saúde</span> <span style="font-weight: 500; color: #0069a8">Fácil</span></p>
+<p style="margin: 0; font-size: 15px; line-height: 1.5; color: #2c3a46">Plus Jakarta Sans — ExtraBold 800 em “Saúde”, Medium 500 em “Fácil”, espaçamento −3,5%. Gratuita no Google Fonts.</p>
+<p style="margin: 0; font-family: Inter, sans-serif; font-size: 15px; line-height: 1.5; color: #2c3a46">Inter segue como fonte da interface, como já está no app.</p>
+</div>
+<div style="background: #f0f9ff; border-radius: 18px; padding: 24px 28px; display: flex; flex-direction: column; gap: 10px">
+<h3 style="margin: 0; font-size: 13px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: #00598a">Conceito e uso</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.5; color: #2c3a46">A cruz médica representa a saúde; o check que escapa da cruz representa a consulta confirmada com facilidade, o “fácil” do nome.</p>
+<p style="margin: 0; font-size: 15px; line-height: 1.5; color: #2c3a46">Área de respiro: a largura de um braço da cruz em volta de toda a logo. Tamanho mínimo: 120 px de largura na horizontal, 24 px no símbolo isolado. Não distorcer, não trocar as cores nem aplicar sombras.</p>
+</div>
+</div>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1200,"height":620}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

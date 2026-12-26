@@ -1,0 +1,22 @@
+semana,dia,rede,formato,pilar,tema,titulo,status,observacao
+1,segunda,Instagram,carrossel,5,escuro,Apresentação (fixar),pronto,conteudo/instagram/post-01-apresentacao; confirmar a cota grátis
+1,segunda,Instagram,reels,2,claro,Check-in por QR Code,pronto,"reels-02-checkin-narrado (versão sem voz: reels-01)"
+1,segunda,Instagram,estático,5,claro,Para quem é,arte no canvas,design/Post3-Para-quem.dc.html
+1,quarta,Instagram,carrossel,2,claro,Como o paciente marca,a produzir,
+1,quarta,Instagram,carrossel,1,escuro,Como reduzir faltas,a produzir,Dor forte
+1,sexta,Instagram,reels,2,claro,Teleconsulta,bloqueado,Só depois de testar uma chamada real; ver dados/produto.md
+1,sexta,Instagram,vídeo,3,escuro,Bastidores: quem criou,a produzir,Lucas grava
+1,sábado,Instagram,reels,2,claro,Recepção em tempo real,a produzir,
+1,sábado,Instagram,estático,5,escuro,Oferta de lançamento,bloqueado,Depende da decisão de oferta
+2,segunda,Instagram,reels,2,claro,Agendar em 5 passos (paciente),a produzir,
+2,quarta,Instagram,carrossel,1,claro,3 erros que lotam a recepção,a produzir,
+2,sexta,Instagram,reels,2,escuro,Criar um serviço com preço e duração,a produzir,Tratar como novidade
+2,sábado,Instagram,estático,2,claro,"Presencial ou on-line, a mesma agenda",bloqueado,Depende da teleconsulta
+3,segunda,Instagram,reels,2,claro,O painel da recepção num dia cheio,a produzir,
+3,quarta,Instagram,carrossel,2,claro,Gerenciar equipe e recepcionistas,a produzir,
+3,sexta,Instagram,reels,2,claro,O financeiro da clínica e os repasses,a produzir,
+3,sábado,Instagram,vídeo,3,escuro,Uma funcionalidade pedida por cliente,a produzir,
+4,segunda,Instagram,reels,2,claro,Exames e prontuário do paciente,a produzir,
+4,quarta,Instagram,carrossel,1,claro,Perguntas da DM respondidas,a produzir,
+4,sexta,Instagram,vídeo,4,claro,Depoimento do primeiro cliente,a produzir,Só com autorização por escrito
+4,sábado,Instagram,estático,5,escuro,Comece grátis + demonstração,bloqueado,Depende da decisão de oferta

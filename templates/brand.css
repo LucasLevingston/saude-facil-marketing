@@ -1,0 +1,41 @@
+/* Saúde Fácil — base visual dos posts (Serenidade Clínica)
+   Fontes: url() relativo a este arquivo (templates/) → ../assets/fonts */
+@font-face{font-family:"Jakarta";font-weight:300;src:url(../assets/fonts/plus-jakarta-sans-latin-300-normal.woff2) format("woff2")}
+@font-face{font-family:"Jakarta";font-weight:400;src:url(../assets/fonts/plus-jakarta-sans-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Jakarta";font-weight:500;src:url(../assets/fonts/plus-jakarta-sans-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:"Jakarta";font-weight:600;src:url(../assets/fonts/plus-jakarta-sans-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Jakarta";font-weight:700;src:url(../assets/fonts/plus-jakarta-sans-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:"Jakarta";font-weight:800;src:url(../assets/fonts/plus-jakarta-sans-latin-800-normal.woff2) format("woff2")}
+@font-face{font-family:"Plex Mono";font-weight:400;src:url(../assets/fonts/IBMPlexMono-Regular.ttf) format("truetype")}
+
+:root{
+  --profundo:#052f4a; --saude:#0069a8; --clinico:#0084d1; --ceu:#00a6f4;
+  --ceu-claro:#74d4ff; --turquesa:#59a7be; --gelo:#f0f9ff; --tinta:#0f1720;
+  --m:72px;             /* margem externa */
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1350px;overflow:hidden}
+body{font-family:"Jakarta",sans-serif;-webkit-font-smoothing:antialiased;text-rendering:geometricPrecision}
+
+.slide{position:relative;width:1080px;height:1350px;overflow:hidden}
+.dark{background:var(--profundo);color:#fff}
+.light{background:var(--gelo);color:var(--profundo)}
+.white{background:#fff;color:var(--profundo)}
+
+/* Marcadores clínicos: topo e rodapé */
+.meta,.foot{position:absolute;left:var(--m);right:var(--m);display:flex;justify-content:space-between;align-items:center;
+  font-family:"Plex Mono",monospace;font-size:17px;letter-spacing:.16em;text-transform:uppercase}
+.meta{top:60px}.foot{bottom:58px}
+.dark .meta,.dark .foot{color:rgba(183,211,227,.78)}
+.light .meta,.light .foot,.white .meta,.white .foot{color:rgba(5,47,74,.55)}
+.meta .rule,.foot .rule{flex:1;height:1px;margin:0 24px;background:currentColor;opacity:.35}
+
+.mono{font-family:"Plex Mono",monospace;letter-spacing:.14em;text-transform:uppercase}
+.h-xl{font-weight:800;font-size:112px;line-height:1.0;letter-spacing:-.045em}
+.h-l{font-weight:800;font-size:84px;line-height:1.03;letter-spacing:-.04em}
+.h-m{font-weight:700;font-size:64px;line-height:1.08;letter-spacing:-.035em}
+.soft{font-weight:400}
+.accent-dark{color:var(--ceu-claro)}
+.accent-light{color:var(--saude)}
+.abs{position:absolute}
+svg{display:block}

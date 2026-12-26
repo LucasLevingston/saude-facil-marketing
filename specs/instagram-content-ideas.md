@@ -1,5 +1,7 @@
 # Ideias de Conteúdo — Instagram Saúde Fácil
 
+> Antes de usar uma ideia, confira `dados/produto.md`: teste de 7 dias, planos e telemedicina estão pendentes.
+
 ## Formatos recomendados
 
 | Formato | Uso ideal |
@@ -46,4 +48,4 @@
 
 ## CTA padrão
 
-> "7 dias grátis, sem cartão. Link na bio ↗"
+> "Comece grátis. Link na bio ↗"
