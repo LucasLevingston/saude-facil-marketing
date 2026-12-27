@@ -22,7 +22,7 @@ O site, a API e os materiais dizem coisas diferentes. **Até Lucas decidir, nenh
 | Funcionalidade | Pode divulgar? | Observação |
 |---|---|---|
 | Agenda e agendamento online | Sim | |
-| Check-in por QR Code e fila da recepção | Confirmar | Fluxo (Lucas, 26/12): a clínica mostra o QR Code e o paciente lê, ou o atendente coloca na fila. No código: o check-in feito pelo paciente é recusado (`canCheckIn` não inclui PATIENT) e a recepção só tem o campo de token, sem botão para pôr na fila. Testar ou corrigir antes de publicar |
+| Check-in por QR Code e fila da recepção | Confirmar | Fluxo (Lucas, 26/12): a clínica mostra o QR Code e o paciente lê, ou o atendente coloca na fila. Corrigido e testado com Playwright em 26/12 (consulta-facil-api #182, consulta-facil #417). Vira "Sim" quando os dois PRs estiverem em produção. Prints em `screenshots/features/checkin-*` e `recepcao-*` |
 | Anamnese, prontuário e exames | Sim | |
 | Pagamento por Mercado Pago | Sim | |
 | Financeiro e analytics | Sim | Valores dos prints são de teste |
