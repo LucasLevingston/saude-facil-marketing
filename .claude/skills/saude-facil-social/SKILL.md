@@ -1,6 +1,6 @@
 ---
 name: saude-facil-social
-description: Cria posts, Reels, carrosséis, legendas e calendários para as redes sociais do Saúde Fácil (antigo Consulta Fácil), no tom e na identidade visual da marca.
+description: Cria posts, Reels, carrosséis, legendas e calendários para as redes sociais do Saúde Fácil, no tom e na identidade visual da marca.
 ---
 
 # Saúde Fácil: conteúdo para redes sociais
