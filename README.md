@@ -1,6 +1,6 @@
 # Saúde Fácil — central de marketing
 
-Fonte única de marca, dados, skill, modelos e peças do **Saúde Fácil** (antigo Consulta Fácil).
+Fonte única de marca, dados, skill, modelos e peças do **Saúde Fácil**.
 
 | Preciso de… | Onde está |
 |---|---|

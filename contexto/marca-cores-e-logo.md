@@ -1,6 +1,6 @@
 # Saúde Fácil — kit da logo
 
-Marca nova do antigo **Consulta Fácil**. A pasta `assets/logo/` traz os arquivos para os temas **claro** e **escuro** da aplicação.
+Marca do **Saúde Fácil**. A pasta `assets/logo/` traz os arquivos para os temas **claro** e **escuro** da aplicação.
 
 ## Conceito
 
